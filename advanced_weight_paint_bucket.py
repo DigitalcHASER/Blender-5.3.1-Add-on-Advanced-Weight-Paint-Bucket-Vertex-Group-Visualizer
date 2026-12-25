@@ -3,7 +3,7 @@
 
 bl_info = {
     "name": "Advanced Weight Paint Bucket & Vertex Group Visualizer",
-    "author": "Advanced Weight Paint Tools",
+    "author": "Digital Chaser",
     "version": (1, 0, 0),
     "blender": (5, 3, 1),
     "location": "View3D > Sidebar (N-Panel) > Advanced Weight Paint",
